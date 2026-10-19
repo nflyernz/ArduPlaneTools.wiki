@@ -21,7 +21,9 @@ No EdgeTX CSV file or Battery Pack ID is needed for this module.
 5. Read the report below the controls. APT reports each detected flight and logged battery-monitor instance in order.
 6. Click **Docs** on the same page for the shorter in-app description and glossary.
 
-<!-- Screenshot 1 to add: APT Battery Analysis page, showing Source BIN, Choose BIN, Analyse, Docs, and the top of a real report. Proposed file: Docs/wiki_images/battery-analysis-controls.png. Use a redacted screenshot captured from the actual v1.0 GUI. -->
+![Battery Analysis tab with a selected BIN and the beginning of the flight report](https://raw.githubusercontent.com/nflyernz/ArduPlaneTools/main/Docs/wiki_images/battery-analysis-overview.png)
+
+*The selected BIN, Battery Analysis controls and beginning of a flight-scoped report.*
 
 ## Read the report
 
@@ -63,7 +65,9 @@ The **BOUNDED LOAD EVENTS** section records supported time-bounded load contexts
 
 A missing event, threshold or sensor value may appear as unavailable. It should not be interpreted as a measured zero.
 
-<!-- Screenshot 2 to add: cropped report showing Flight duration, consumption, HIGHEST-LOAD EVENT and the beginning of BOUNDED LOAD EVENTS. Proposed file: Docs/wiki_images/battery-analysis-report.png. -->
+![Battery Analysis highest-load and bounded load-event evidence](https://raw.githubusercontent.com/nflyernz/ArduPlaneTools/main/Docs/wiki_images/battery-analysis-load-events.png)
+
+*Highest-load and bounded load-event evidence from the same read-only report.*
 
 ### Warnings and unavailable values
 
