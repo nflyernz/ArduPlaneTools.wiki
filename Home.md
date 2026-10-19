@@ -13,8 +13,8 @@ Each module chapter will cover its required input, the steps to run it, annotate
 ### Battery & packs
 
 - [Battery Analysis](Battery-Analysis) — Inspect consumption, voltage sag, load events and configured voltage margins in a BIN log.
-- **Battery Pack Management** — Assign physical batteries to logs and record supported history. *Chapter forthcoming.*
-- **Pack Performance** — Compare saved observations across sessions. *Chapter forthcoming.*
+- [Battery Pack Management](Battery-Pack-Management) — Assign physical batteries to logs and record supported history.
+- [Pack Performance](Pack-Performance) — Compare saved observations across sessions.
 
 ### Flight analysis
 

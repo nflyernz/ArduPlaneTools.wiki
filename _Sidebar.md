@@ -5,6 +5,8 @@
 
 **Battery & packs**
 - [Battery Analysis](Battery-Analysis)
+- [Battery Pack Management](Battery-Pack-Management)
+- [Pack Performance](Pack-Performance)
 
 **Other module chapters**
 - Coming soon
