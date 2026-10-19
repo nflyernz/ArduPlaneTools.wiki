@@ -8,8 +8,12 @@
 - [Battery Pack Management](Battery-Pack-Management)
 - [Pack Performance](Pack-Performance)
 
-**Other module chapters**
-- Coming soon
+**Flight analysis**
+- [TAKEOFF](TAKEOFF)
+- [Landing](Landing)
+- [AUTOTUNE](AUTOTUNE)
+- [Stall](Stall)
+- [Events](Events)
 
 **Reference**
 - [Project README](https://github.com/nflyernz/ArduPlaneTools#readme)

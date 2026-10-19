@@ -18,11 +18,11 @@ Each module chapter will cover its required input, the steps to run it, annotate
 
 ### Flight analysis
 
-- **TAKEOFF** — Launch triggers, control stages and performance. *Chapter forthcoming.*
-- **Landing** — Approach, preflare, flare and landing/rollout evidence. *Chapter forthcoming.*
-- **AUTOTUNE** — Sessions, axes and saved gain evidence. *Chapter forthcoming.*
-- **Stall** — FBWA slow-flight and attitude-departure evidence. *Chapter forthcoming.*
-- **Events** — Chronological flight events. *Chapter forthcoming.*
+- [TAKEOFF](TAKEOFF) — Launch triggers, control stages and performance.
+- [Landing](Landing) — Approach, preflare, flare and landing/rollout evidence.
+- [AUTOTUNE](AUTOTUNE) — Sessions, axes and saved gain evidence.
+- [Stall](Stall) — FBWA slow-flight and attitude-departure evidence.
+- [Events](Events) — Chronological flight events.
 
 ### Radio & diagnostics
 
