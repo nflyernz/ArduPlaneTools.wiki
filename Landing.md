@@ -21,8 +21,6 @@ The GUI analyses every detected flight in the selected BIN. It does not require 
 5. Review each flight and landing attempt in the report panel.
 6. Click **Docs** for the in-app description and glossary.
 
-<!-- Screenshot to add: Landing tab with a selected BIN and the first detected flight/attempt visible. Suggested file: images/landing-01-attempt-overview.png. Insert using the clickable full-resolution convention in AUTHORING.md. -->
-
 ## Read the report
 
 ### Flights, landing windows and attempts
@@ -57,7 +55,9 @@ The final section identifies how the attempt ended. Current report labels includ
 
 When a GPS stop is available, the report can show flare-to-stop time and distance from the target. GPS stop is rollout evidence based on groundspeed; it is not necessarily the touchdown time and does not prove wheel contact.
 
-<!-- Screenshot to add: one complete Landing attempt showing preflare, flare, optional rangefinder evidence if available, and the termination reason. Suggested file: images/landing-02-attempt-details.png. Insert using the clickable full-resolution convention in AUTHORING.md. -->
+[![Landing attempt with approach, preflare, flare, rangefinder and termination evidence](images/landing-01-attempt-evidence.png)](images/landing-01-attempt-evidence.png)
+
+*One detected attempt shows the bounded approach, preflare, flare and rangefinder evidence. Its end reason is **Flight ended before landing stop detected**, so APT does not invent rollout completion.*
 
 ## Limitations
 

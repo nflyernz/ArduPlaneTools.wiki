@@ -22,8 +22,6 @@
 
 The GUI processes every detected flight in order. The terminal workflow instead lets you select one flight when a BIN contains several.
 
-<!-- Screenshot to add: Events tab showing two or more event types in one flight timeline. Suggested file: images/events-01-flight-timeline.png. Insert using the clickable full-resolution convention in AUTHORING.md. -->
-
 ## Read the report
 
 Each flight remains a separate section. Its header shows:
@@ -49,7 +47,9 @@ The current timeline merges three sources:
 
 Events from the three sources are merged and sorted chronologically. When records share a timestamp, the extractor preserves a deterministic retained order. This makes the timeline useful for examining the sequence around mode changes, firmware messages and landing-stage transitions.
 
-<!-- Screenshot to add: a closer report view showing timestamps, MSG, MODE and LAND_STAGE details in chronological order. Suggested file: images/events-02-event-details.png. Insert using the clickable full-resolution convention in AUTHORING.md. -->
+[![Events timeline with MSG, MODE and LAND stage records in time order](images/events-01-flight-timeline.png)](images/events-01-flight-timeline.png)
+
+*The single flight timeline merges firmware messages, mode records and changed landing stages by log-relative time while preserving each event's source detail.*
 
 ### Empty results
 

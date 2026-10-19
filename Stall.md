@@ -27,7 +27,9 @@ Stop the test and initiate the planned recovery if control becomes uncertain or 
 6. Review each detected flight independently in the report panel.
 7. Click **Docs** for the shorter description and glossary.
 
-<!-- Screenshot to add: Stall tab with Docs, Test Procedure and Analyse controls plus the flight classification summary. Suggested file: images/stall-01-classification-summary.png. Insert using the clickable full-resolution convention in AUTHORING.md. -->
+[![Stall Analysis flight classification summaries and safety controls](images/stall-01-classification-summary.png)](images/stall-01-classification-summary.png)
+
+*The flight summaries count no-demonstrated-departure, ambiguous and rejected outcomes independently. These flights contain no probable departure and therefore no comparable probable-departure cohort.*
 
 ## Read the report
 
@@ -68,7 +70,9 @@ For probable departures, the report can identify observed pilot-demand reduction
 
 These are recovery-control milestones. They do not assert that recovery was complete, that the aircraft was safe to continue testing, or that a mode switch guaranteed recovery.
 
-<!-- Screenshot to add: one probable or ambiguous attempt showing departure, airspeed provenance and recovery observations without exposing private log details. Suggested file: images/stall-02-attempt-evidence.png. Insert using the clickable full-resolution convention in AUTHORING.md. -->
+[![Probable Stall attitude-departure evidence with airspeed and recovery observations](images/stall-02-attempt-evidence.png)](images/stall-02-attempt-evidence.png)
+
+*The probable departure retains pilot demand, FBWA target, measured pitch, raw-airspeed provenance and bounded recovery observations. Nearby no-demonstrated-departure attempts remain separately classified.*
 
 ## What the result does not prove
 

@@ -21,7 +21,9 @@ A TAKEOFF-mode execution is an interval owned by ArduPlane Mode 13. Runtime AUTO
 5. Read the report in the panel below the controls.
 6. Click **Docs** for the shorter in-app description and glossary.
 
-<!-- Screenshot to add: TAKEOFF tab with Source BIN selected, Docs and Analyse controls, and the execution summary visible. Suggested file: images/takeoff-01-execution-summary.png. Insert using the clickable full-resolution convention in AUTHORING.md. -->
+[![TAKEOFF execution summary with completed and mode-exit-censored results](images/takeoff-01-execution-summary.png)](images/takeoff-01-execution-summary.png)
+
+*The summary keeps triggered, already-airborne and omitted non-trigger executions distinct. Completed and mode-exit-censored takeoffs are not combined.*
 
 ## Read the report
 
@@ -65,7 +67,9 @@ Depending on the available messages and configuration, a triggered execution can
 - A bounded rangefinder height response for a supported immediate-takeoff-pitch profile.
 - Trigger-time TAKEOFF configuration and the selected pitch-control path.
 
-<!-- Screenshot to add: one expanded TAKEOFF result showing timing, phase evidence, performance measurements and a Completed or Mode exit before completion status. Suggested file: images/takeoff-02-performance-evidence.png. Insert using the clickable full-resolution convention in AUTHORING.md. -->
+[![Detailed TAKEOFF phase and performance evidence for a censored execution](images/takeoff-02-performance-evidence.png)](images/takeoff-02-performance-evidence.png)
+
+*This execution ended by mode exit. APT retains its bounded phase, airspeed, rangefinder, control and commanded-throttle evidence without labelling the TAKEOFF control stage complete.*
 
 ## Firmware evidence versus measured behaviour
 

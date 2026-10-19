@@ -21,8 +21,6 @@
 
 If no supported session boundaries are present, APT reports **No authoritative AUTOTUNE sessions found.** It does not manufacture a session from isolated gain values.
 
-<!-- Screenshot to add: AUTOTUNE tab showing the session count and the beginning of one session. Suggested file: images/autotune-01-session-overview.png. Insert using the clickable full-resolution convention in AUTHORING.md. -->
-
 ## Read the report
 
 ### Sessions and termination
@@ -65,7 +63,9 @@ The report keeps several forms of persistence evidence distinct:
 
 A completion milestone or save request alone should not be described as proof that every tuned gain was persistently saved. Review the parameter-save records and any evidence warnings.
 
-<!-- Screenshot to add: an AUTOTUNE session with active-axis demand periods, runtime gains, completion milestone and persistence evidence visible. Suggested file: images/autotune-02-axis-and-save-evidence.png. Insert using the clickable full-resolution convention in AUTHORING.md. -->
+[![AUTOTUNE session with active axes, runtime gains and parameter-save evidence](images/autotune-01-session-and-save-evidence.png)](images/autotune-01-session-and-save-evidence.png)
+
+*The session separates configured and active axes, runtime gains, completion milestones, save requests and the actual parameter-save records observed for Roll and Pitch.*
 
 ## Limitations
 
