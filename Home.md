@@ -26,8 +26,8 @@ Each module chapter will cover its required input, the steps to run it, annotate
 
 ### Radio & diagnostics
 
-- **Radio Link** — RC failsafe and response evidence, with optional EdgeTX CSV. *Chapter forthcoming.*
-- **Range-Walk Comparison** — Landmark-aligned RF comparisons of saved walks. *Chapter forthcoming.*
+- [Radio Link](Radio-Link) — RC failsafe and response evidence, with optional EdgeTX CSV.
+- [Range-Walk Comparison](Range-Walk-Comparison) — Landmark-aligned RF comparisons of saved walks.
 
 ### Reference
 
@@ -41,4 +41,3 @@ Each module chapter will cover its required input, the steps to run it, annotate
 - A logged state, command or threshold is not always proof of the aircraft's physical response.
 - Unavailable measurements are not treated as zero or silently inferred.
 - The reports support investigation and tuning decisions; they do not certify airworthiness or replace safe flight-test practices.
-

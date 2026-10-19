@@ -15,6 +15,10 @@
 - [Stall](Stall)
 - [Events](Events)
 
+**Radio & diagnostics**
+- [Radio Link](Radio-Link)
+- [Range-Walk Comparison](Range-Walk-Comparison)
+
 **Reference**
 - [Project README](https://github.com/nflyernz/ArduPlaneTools#readme)
 - [Issues and feedback](https://github.com/nflyernz/ArduPlaneTools/issues)
