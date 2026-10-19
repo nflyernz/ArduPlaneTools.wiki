@@ -22,7 +22,9 @@ A Pack ID applies to the **entire BIN**, including every detected flight in that
 
 Simply selecting a BIN or opening this tab performs a read-only lookup. It does not change an association or record history.
 
-<!-- Screenshot: insert images/battery-pack-management-01-selected-bin.png here after privacy review. Capture the Battery Pack Management tab with a selected BIN, its Association, and all four control groups visible. Redact private paths and identifying filenames without changing control labels. -->
+![Battery Pack Management showing a selected BIN association and pack controls](images/battery-pack-management-01-controls.png)
+
+*The selected BIN panel shows its tracked Pack ID and the available management controls. The local path and filename are redacted for privacy.*
 
 ## Create and assign a Pack ID
 
@@ -61,8 +63,6 @@ Renaming changes the identity globally; it is not limited to the currently selec
 
 An empty, duplicate, invalid or unchanged replacement is not applied. Renaming does not open or modify the original BIN files.
 
-<!-- Screenshot: insert images/battery-pack-management-02-confirmation.png here after privacy review. Capture one representative confirmation dialog with the filename anonymized and the Yes/Cancel safeguards visible. -->
-
 ## Record AUTO takeoff history
 
 Assign the selected BIN to the correct Pack ID before recording history.
@@ -79,8 +79,6 @@ The operation reads supported TAKEOFF and battery evidence from the whole BIN. A
 Recording the same unchanged BIN again is idempotent: APT does not add duplicates for observations it already retained under the same supported analysis semantics. A repeat can therefore report zero new observations.
 
 Recorded observations become available under the currently owning Pack ID in [Pack Performance](Pack-Performance). Use **Refresh** there after changing identities, associations or history.
-
-<!-- Screenshot: insert images/battery-pack-management-03-history-result.png here after privacy review. Capture a tracked Pack ID, the Record AUTO takeoff history controls, and a successful result stating the number of new observations. -->
 
 ## Understand saved identity and history
 
