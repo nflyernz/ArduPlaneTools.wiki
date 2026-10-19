@@ -20,7 +20,9 @@ The BIN is the authoritative source for RC-input failsafe episodes, short and lo
 4. Read the compact aircraft result. Use **Show detailed evidence** for episode-by-episode timing, state and response evidence, or **Show summary** to return to the compact view. These controls use the same completed BIN analysis.
 5. Click **Docs** for the in-app description and glossary. Click **Test Procedure** before conducting a deliberate ground test.
 
-<!-- Screenshot: Radio Link summary and detailed-evidence controls after BIN analysis. Suggested filename: images/radio-link-01-aircraft-report.png -->
+[![Radio Link aircraft report showing four RC-input loss episodes and recorded failsafe responses](images/radio-link-01-aircraft-report.png)](images/radio-link-01-aircraft-report.png)
+
+*The aircraft BIN summary remains the authoritative episode record. It shows the sampled invalid spans, observed short and long actions, mode responses and timing assessment without treating RF telemetry as the episode boundary.*
 
 ### Add optional EdgeTX evidence
 
@@ -35,7 +37,9 @@ After the BIN analysis has completed:
 
 Manual selection permits APT to examine the chosen file. It does **not** prove that the CSV and BIN record the same test session. Pairing and precise timeline alignment remain separate evidence decisions.
 
-<!-- Screenshot: optional EdgeTX controls, selected-candidate diagnostic and resulting evidence. Suggested filename: images/radio-link-02-edgetx-evidence.png -->
+[![Optional EdgeTX evidence showing automatic pairing, coarse alignment and unavailable telemetry around aircraft episodes](images/radio-link-02-edgetx-evidence.png)](images/radio-link-02-edgetx-evidence.png)
+
+*Optional transmitter evidence is presented below the aircraft result with its own pairing and alignment status. Here the session-wide RF observations are retained, while the report explicitly withholds an RF value at the aircraft RC-input event.*
 
 ## Read the report
 

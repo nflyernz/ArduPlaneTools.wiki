@@ -25,7 +25,9 @@ Keep each CSV within one fresh transmitter power-on and logging session. Preserv
 
 Brief or incomplete movements do not qualify as marker holds. If APT reports no clear elevator-stick deflections, review the recording and try the opposite direction where appropriate; do not manufacture a marker to reach five.
 
-<!-- Screenshot: CSV & Markers page showing Automatic/Opposite direction, five detected candidates and timing evidence. Suggested filename: images/range-walk-comparison-01-markers.png -->
+[![Range-Walk CSV and marker page showing Automatic detection and five sustained elevator candidates](images/range-walk-comparison-01-markers.png)](images/range-walk-comparison-01-markers.png)
+
+*Automatic detection selected the stronger positive-Ele sequence and found five complete holds. The candidates still require operator confirmation against the physical landmarks.*
 
 ## Establish and save Walk 1
 
@@ -41,7 +43,9 @@ Walk 1 uses the original radio arrangement and establishes the fixed reference f
 
 A valid Walk 1 requires all five marker candidates. Five markers bound four moving sections: release of marker 1 to onset of marker 2, continuing through release of marker 4 to onset of marker 5. The stationary marker holds remain separate evidence.
 
-<!-- Screenshot: Walk Setup & Landmarks with the five named Walk 1 mappings and radio configuration. Suggested filename: images/range-walk-comparison-02-baseline.png -->
+[![Walk 1 setup with five chronologically mapped landmarks, radio configuration and RF settings](images/range-walk-comparison-02-baseline.png)](images/range-walk-comparison-02-baseline.png)
+
+*Walk 1 maps each candidate to a named physical landmark in recorded order. Landmark 5 is the turnaround; the antenna arrangement and optional operator-entered RF settings document the baseline.*
 
 ## Record an additional walk
 
@@ -69,9 +73,13 @@ APT preserves a checksum-identified managed copy of each saved CSV. Saved metada
 
 Version-1 baseline-only records remain readable, but APT cannot invent an associated walk or numerical comparison. Missing, corrupt, checksum-mismatched or incompatible saved evidence produces an explicit error instead of reconstructed RF values.
 
-<!-- Screenshot: History & Comparison selectors and four-section comparison table. Suggested filename: images/range-walk-comparison-03-section-table.png -->
+[![History and Comparison section table with baseline and comparison evidence for four sections](images/range-walk-comparison-03-section-table.png)](images/range-walk-comparison-03-section-table.png)
 
-<!-- Screenshot: Plots tab showing the per-walk traces and two-panel RSSI/RQly section comparison. Suggested filename: images/range-walk-comparison-04-plots.png -->
+*The four landmark-bounded sections produce eight rows: one baseline and one comparison row per section. Coverage, unavailable intervals and the inherited-settings qualification remain visible beside the RF statistics.*
+
+[![Range-Walk plots tab showing the two-panel RSSI and link-quality section comparison](images/range-walk-comparison-04-plots.png)](images/range-walk-comparison-04-plots.png)
+
+*The third plot view compares both `1RSS` P10 and `RQly` P10 across the four sections. The same **Plots** area also provides the individual Walk 1 and comparison-walk RF traces.*
 
 ## Read the comparison
 
