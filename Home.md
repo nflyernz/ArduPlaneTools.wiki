@@ -31,7 +31,9 @@ Each module chapter will cover its required input, the steps to run it, annotate
 
 ### Reference
 
-- **Getting Started**, **Test Procedures**, **Data & Backups**, and **Glossary** will be added as the manual develops.
+- [Field Test Procedures](Field-Test-Procedures) — Safety-focused navigation for the established Radio Link, Range-Walk and Stall procedures.
+- [Terminology and Evidence](Terminology-and-Evidence) — Common evidence language and distinctions used across APT reports.
+- [Data Storage and Backups](Data-Storage-and-Backups) — Persistent battery and Range-Walk data, source-file retention and backup guidance.
 - [Project README](https://github.com/nflyernz/ArduPlaneTools#readme) — Installation, launching APT, basic operation and current support scope.
 - [Report an issue](https://github.com/nflyernz/ArduPlaneTools/issues) — Report problems or documentation corrections.
 

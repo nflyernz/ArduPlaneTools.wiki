@@ -20,5 +20,8 @@
 - [Range-Walk Comparison](Range-Walk-Comparison)
 
 **Reference**
+- [Field Test Procedures](Field-Test-Procedures)
+- [Terminology and Evidence](Terminology-and-Evidence)
+- [Data Storage and Backups](Data-Storage-and-Backups)
 - [Project README](https://github.com/nflyernz/ArduPlaneTools#readme)
 - [Issues and feedback](https://github.com/nflyernz/ArduPlaneTools/issues)
