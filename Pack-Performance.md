@@ -23,7 +23,7 @@ No **Source BIN** selection is required. Pack Performance works from APT's saved
 
 If no registered packs exist, the report shows **No known Battery Pack IDs.** If the selected pack has no retained observations, it reports that explicitly rather than inventing measurements.
 
-![Pack Performance Pack ID selector and report controls](images/pack-performance-01-controls.png)
+[![Pack Performance Pack ID selector and report controls](images/pack-performance-01-controls.png)](images/pack-performance-01-controls.png)
 
 *Choose a saved physical Pack ID, then use **View report**. **Refresh** reloads saved identities and history; no BIN selection is required.*
 
@@ -60,7 +60,7 @@ Both sections use the same observation fields:
 
 **Unavailable** means that the stored observation does not support that measurement. It is not a measured zero.
 
-![Pack Performance report with first-session and all-takeoff evidence](images/pack-performance-02-report.png)
+[![Pack Performance report with first-session and all-takeoff evidence](images/pack-performance-02-report.png)](images/pack-performance-02-report.png)
 
 *The report separates the first takeoff in each battery session from all retained AUTO takeoffs. Dates and source filenames are redacted; the displayed electrical measurements are unchanged.*
 

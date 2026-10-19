@@ -22,7 +22,7 @@ A Pack ID applies to the **entire BIN**, including every detected flight in that
 
 Simply selecting a BIN or opening this tab performs a read-only lookup. It does not change an association or record history.
 
-![Battery Pack Management showing a selected BIN association and pack controls](images/battery-pack-management-01-controls.png)
+[![Battery Pack Management showing a selected BIN association and pack controls](images/battery-pack-management-01-controls.png)](images/battery-pack-management-01-controls.png)
 
 *The selected BIN panel shows its tracked Pack ID and the available management controls. The local path and filename are redacted for privacy.*
 

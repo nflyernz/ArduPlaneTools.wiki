@@ -50,13 +50,13 @@ Where a module has multiple GUI pages or optional evidence, describe the normal 
 
 ## Markdown image form
 
-For images owned by this Wiki repository:
+Make every embedded screenshot clickable so readers can open its full-resolution source. Use the same path or URL for the embedded image and its enclosing link:
 
 ```markdown
-![Concise description of the visible APT screen](images/module-slug-01-subject.png)
+[![Concise description of the visible APT screen](images/module-slug-01-subject.png)](images/module-slug-01-subject.png)
 ```
 
-Use repository-relative paths so the Wiki clone can validate them locally. External images already published in the main APT repository may use stable raw GitHub URLs rather than being duplicated.
+Use repository-relative paths for Wiki-owned images so the Wiki clone can validate both the embedded image and full-resolution link locally. External images already published in the main APT repository may use stable raw GitHub URLs rather than being duplicated; use that same URL as the enclosing full-resolution link.
 
 ## Review checklist
 
